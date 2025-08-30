@@ -26,7 +26,7 @@ public class Ludoman extends Hero {
                     hero.setHealth(hero.getHealth() - damage);
                     System.out.println(this.getName() + " бросает две игральные кости--- "
                             + dice_1 + " и " + dice_2
-                            + " и случайно ударил " + hero.getName() + " на " + damage);
+                            + " и нанес удар " + hero.getName() + " на " + damage);
 
                 }
 
